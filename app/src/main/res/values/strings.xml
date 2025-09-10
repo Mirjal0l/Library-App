@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SQLiteCRUD</string>
+    <string name="id_key">id_key</string>
+    <string name="title_key">title_key</string>
+    <string name="author_key">author_key</string>
+    <string name="pages_key">pages_key</string>
+</resources>
